@@ -1,0 +1,7 @@
+interface:
+  display_name: "视频一比一复刻拆解"
+  short_description: "真实读片并输出逐0.5秒、固定15秒分段的复刻提示词"
+  default_prompt: "使用 $video-replication-breakdown，完整拆解我提供的授权视频并生成可直接投喂的视频复刻方案。"
+
+policy:
+  allow_implicit_invocation: true
